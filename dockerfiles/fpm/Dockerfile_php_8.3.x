@@ -1,4 +1,4 @@
-FROM php:8.3.37-fpm
+FROM php:8.3.38-fpm
 #Docker官方說明文件
 RUN apt-get update && apt-get install -y \
                 autoconf \
